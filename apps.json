@@ -12,6 +12,17 @@
     "manual_url": "https://github.com/GustavoDuranBR/syntax_code/releases/download/v2.4.0/Manual_Instalacao_Jurix_v2.4.0.pdf"
   },
   {
+    "id": "arcana",
+    "titulo": "Arcana Brasilis",
+    "rotulo": "Jogo · em desenvolvimento",
+    "icone": "fa-dragon",
+    "versao": null,
+    "categoria": "projeto",
+    "resumo": "Jogo de cartas colecionáveis com a cara do Brasil: 633 cartas com lendas, bichos, festas e lugares daqui, campanha, desafios e duelos online.",
+    "detalhes_url": "arcana-brasilis.html",
+    "download_url": null
+  },
+  {
     "id": "poemarkethelper",
     "titulo": "PoE Market Helper",
     "rotulo": "Games · comunidade",

@@ -10,6 +10,7 @@ HTML, CSS e JavaScript puros, sem build: basta editar e publicar.
 ```text
 index.html              página inicial (serviços, Jurix em destaque, projetos da comunidade)
 sistema-juridico.html   landing do Jurix (CSS e JS em jurix/)
+arcana-brasilis.html    apresentação do jogo Arcana Brasilis (CSS, JS e imagens em arcana/)
 quem-somos.html         sobre a empresa
 discovery.html          levantamento de projeto (envio por EmailJS)
 pytubepro.html, filewizard.html, filereplacer.html, poemarkethelper.html

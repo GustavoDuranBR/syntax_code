@@ -36,6 +36,7 @@ function montarCabecalho() {
                 ${link("index.html#produtos", "Produtos")}
                 ${link("index.html#servicos", "Serviços")}
                 ${link("sistema-juridico.html", "Jurix")}
+                ${link("arcana-brasilis.html", "Arcana Brasilis")}
                 ${link("quem-somos.html", "Sobre")}
                 <a href="discovery.html" class="botao botao-primario botao-pequeno">Iniciar um projeto</a>
             </nav>
@@ -71,6 +72,7 @@ function montarRodape() {
                     <h4>Produtos</h4>
                     <ul>
                         <li><a href="sistema-juridico.html">Jurix</a></li>
+                        <li><a href="arcana-brasilis.html">Arcana Brasilis</a></li>
                         <li><a href="index.html#projetos">Projetos</a></li>
                     </ul>
                 </div>

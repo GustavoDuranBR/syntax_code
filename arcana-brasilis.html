@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcana Brasilis — Jogo de cartas com a cara do Brasil | Syntax Code</title>
+    <meta name="description" content="Arcana Brasilis: jogo de cartas colecionáveis com Saci, Iara, Curupira e outras lendas do Brasil. São 633 cartas em 4 coleções, campanha, desafios e duelos online. Em desenvolvimento.">
+    <link rel="canonical" href="https://syntaxcode.com.br/arcana-brasilis.html">
+    <meta property="og:title" content="Arcana Brasilis — Jogo de cartas com a cara do Brasil">
+    <meta property="og:description" content="633 cartas com lendas, bichos, festas e lugares do Brasil. Em desenvolvimento.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://syntaxcode.com.br/arcana-brasilis.html">
+    <meta property="og:image" content="https://syntaxcode.com.br/arcana/img/compartilhar.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0c1410">
+    <link rel="icon" href="arcana/img/brasao.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700;800&family=Inter:wght@400;500;600&family=Sancreek&display=swap">
+    <link rel="stylesheet" href="arcana/arcana.css?v=20261228">
+</head>
+
+<body>
+    <div class="faixa-syntax">
+        <div class="largura">
+            <a href="index.html"><span aria-hidden="true">&larr;</span> Syntax Code</a>
+            <span>Um jogo Syntax Code</span>
+        </div>
+    </div>
+
+    <header class="topo">
+        <div class="largura topo-conteudo">
+            <a href="#inicio" class="marca" aria-label="Arcana Brasilis — início da página"><img src="arcana/img/brasao.svg" alt="" width="44" height="44"><span>Arcana Brasilis</span></a>
+            <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+            <nav id="menu-principal" class="menu" aria-label="Seções da página">
+                <a href="#cores">As cinco cores</a>
+                <a href="#jogo">O jogo</a>
+                <a href="#colecoes">Coleções</a>
+                <a href="#perguntas">Dúvidas</a>
+                <a href="https://www.youtube.com/@DuranGames" target="_blank" rel="noopener" class="botao botao-pequeno">Acompanhar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+            <img class="hero-arte" src="arcana/img/boitata.webp" alt="Boitatá, a serpente de fogo, atravessando a mata à noite" fetchpriority="high">
+            <div class="largura hero-texto">
+                <h1><span class="logo"><span>Arcana</span><span>Brasilis</span></span><small>Duelos da Terra Encantada</small></h1>
+                <p>Um jogo de cartas com a cara do Brasil. Monte seu deck com lendas, bichos, festas e lugares daqui e chame os encantados para o duelo.</p>
+                <div class="acoes">
+                    <a class="botao" href="https://www.youtube.com/@DuranGames" target="_blank" rel="noopener">Ver o jogo no YouTube</a>
+                    <a class="botao botao-contorno" href="#cores">Conhecer as cartas</a>
+                </div>
+                <p class="hero-nota">Em desenvolvimento. Ainda não está disponível para baixar.</p>
+            </div>
+        </section>
+
+        <section id="cores" class="secao cores" data-cor="vermelho">
+            <div class="largura cores-grade">
+                <div class="cores-carta"><img id="carta-guardiao" src="arcana/img/carta-saci.webp" width="460" height="642" alt="Carta Saci, Dono do Redemoinho"></div>
+                <div>
+                    <h2>Cinco cores, cinco jeitos de jogar</h2>
+                    <p class="abertura">Cada cor tem um guardião, um caminho e um temperamento. Toque numa delas.</p>
+                    <div class="cores-botoes" role="group" aria-label="Escolher uma cor">
+                        <button type="button" data-ver="branco" aria-pressed="false">Branco</button>
+                        <button type="button" data-ver="azul" aria-pressed="false">Azul</button>
+                        <button type="button" data-ver="preto" aria-pressed="false">Preto</button>
+                        <button type="button" data-ver="vermelho" aria-pressed="true">Vermelho</button>
+                        <button type="button" data-ver="verde" aria-pressed="false">Verde</button>
+                    </div>
+                    <div class="cores-texto" aria-live="polite">
+                        <h3 id="cor-caminho">Caminho do Redemoinho</h3>
+                        <p id="cor-ideia">Pressa: atacar primeiro e perguntar depois.</p>
+                        <p id="cor-guardiao">Guardião: Saci, Dono do Redemoinho</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="jogo" class="secao">
+            <div class="largura">
+                <figure class="tela tela-grande">
+                    <img src="arcana/img/tela-duelo.webp" width="1280" height="720" loading="lazy" alt="Duelo em andamento: Saci Menino e dois Cabras do Cangaço atacam a Avó da Estância e as Tocadoras de Gaita">
+                    <figcaption><h2>O duelo</h2><p>Baixe terrenos, chame criaturas e escolha a hora certa de cada mágica. Dá para enfrentar o computador ou outra pessoa pela internet.</p></figcaption>
+                </figure>
+                <div class="telas">
+                    <figure class="tela"><img src="arcana/img/tela-desafios.webp" width="1280" height="720" loading="lazy" alt="Tela dos Desafios das Cores, no Caminho das Matas"><figcaption><h3>Campanha e desafios</h3><p>São 15 missões de campanha e 25 desafios, com um guardião no fim de cada caminho.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-album.webp" width="1280" height="720" loading="lazy" alt="Álbum com as cartas da coleção"><figcaption><h3>Álbum e decks</h3><p>Complete as coleções e monte seus decks do seu jeito, com uma cor ou com várias.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-feira.webp" width="1280" height="720" loading="lazy" alt="Feira com os boosters das coleções"><figcaption><h3>Feira</h3><p>Abra boosters com as moedas que você ganha jogando. Nada é vendido por dinheiro de verdade.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-atelie.webp" width="1280" height="720" loading="lazy" alt="Ateliê com os mascotes caramelo, capivara, mico-leão e tatu-bola"><figcaption><h3>Ateliê</h3><p>Leve um mascote para a mesa: tem caramelo, capivara, mico-leão e tatu-bola.</p></figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="colecoes" class="secao secao-mata">
+            <div class="largura">
+                <h2>633 cartas em quatro coleções</h2>
+                <p class="abertura">Do sertão à floresta, das ladeiras ao fundo dos rios.</p>
+                <ul class="colecoes">
+                    <li><img src="arcana/img/colecao-terra.webp" loading="lazy" alt=""><div><h3>Terra Encantada</h3><p>Cinco biomas, um para cada cor. 90 cartas.</p></div></li>
+                    <li><img src="arcana/img/colecao-caminhos.webp" loading="lazy" alt=""><div><h3>Caminhos do Brasil</h3><p>Festas, ofícios, estradas e bichos. 230 cartas.</p></div></li>
+                    <li><img src="arcana/img/colecao-lendas.webp" loading="lazy" alt=""><div><h3>Lendas do Brasil</h3><p>Os encantados e as assombrações. 112 cartas.</p></div></li>
+                    <li><img src="arcana/img/colecao-gigantes.webp" loading="lazy" alt=""><div><h3>Despertar dos Gigantes</h3><p>Os gigantes da terra acordaram. 201 cartas, a partir de 15 de janeiro de 2027.</p></div></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="perguntas" class="secao">
+            <div class="largura perguntas">
+                <h2>Dúvidas</h2>
+                <div>
+                    <details open><summary>Já posso jogar?</summary><p>Ainda não. O jogo está em desenvolvimento e em testes. As novidades saem primeiro no canal DuranGames.</p></details>
+                    <details><summary>Em quais aparelhos vai rodar?</summary><p>Hoje ele roda em testes no computador com Windows, em celulares Android e no navegador, inclusive em uma TV com controle.</p></details>
+                    <details><summary>Precisa de internet?</summary><p>No computador e no celular, só para os duelos online, o backup do progresso e as atualizações. O resto funciona sem internet.</p></details>
+                    <details><summary>Preciso conhecer jogos de cartas?</summary><p>Não. As primeiras missões são mais simples, e os desafios emprestam um deck pronto para você aprender cada cor.</p></details>
+                    <details><summary>Posso sugerir uma carta?</summary><p>Pode! Conte qual lenda, bicho ou lugar da sua região não pode faltar: deixe um comentário no canal ou escreva para <a href="mailto:contato@syntaxcode.com.br?subject=Arcana%20Brasilis">contato@syntaxcode.com.br</a>.</p></details>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada">
+            <div class="largura">
+                <img src="arcana/img/mascote-caramelo.webp" loading="lazy" alt="" width="180">
+                <div><h2>Acompanhe a criação do jogo</h2><p>Demonstrações, duelos e novidades no canal DuranGames.</p></div>
+                <a class="botao" href="https://www.youtube.com/@DuranGames" target="_blank" rel="noopener">Abrir o canal</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape"><div class="largura"><span>&copy; 2026 Syntax Code. Arcana Brasilis é um jogo original em desenvolvimento.</span><a href="index.html">syntaxcode.com.br</a></div></footer>
+    <script src="arcana/arcana.js?v=20261228"></script>
+</body>
+
+</html>
