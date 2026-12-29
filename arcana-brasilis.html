@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700;800&family=Inter:wght@400;500;600&family=Sancreek&display=swap">
-    <link rel="stylesheet" href="arcana/arcana.css?v=20261228">
+    <link rel="stylesheet" href="arcana/arcana.css?v=20261229">
 </head>
 
 <body>
@@ -38,6 +38,7 @@
             <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
             <nav id="menu-principal" class="menu" aria-label="Seções da página">
                 <a href="#cores">As cinco cores</a>
+                <a href="#embreve">Próximas cartas</a>
                 <a href="#jogo">O jogo</a>
                 <a href="#colecoes">Coleções</a>
                 <a href="#perguntas">Dúvidas</a>
@@ -80,6 +81,35 @@
                     </div>
                 </div>
             </div>
+        </section>
+
+        <section id="embreve" class="secao embreve">
+            <div class="largura">
+                <div class="embreve-topo">
+                    <a id="destaque" class="embreve-destaque" hidden><img width="360" height="504" alt=""></a>
+                    <div>
+                        <h2 id="embreve-titulo">Despertar dos Gigantes</h2>
+                        <p id="embreve-texto" class="abertura">201 cartas novas, reveladas um pouco por dia a partir de 2 de janeiro de 2027. A coleção estreia em 15 de janeiro.</p>
+                        <div class="embreve-barra" aria-hidden="true"><i></i></div>
+                        <p id="embreve-conta" class="embreve-conta"></p>
+                        <p id="embreve-uso" class="embreve-uso">Por enquanto é só para conhecer: elas entram nos boosters e nos decks no dia da estreia.</p>
+                    </div>
+                </div>
+                <div id="embreve-galeria" hidden>
+                    <div class="cores-botoes embreve-cores" role="group" aria-label="Mostrar cartas de uma cor">
+                        <button type="button" data-cor-carta="" aria-pressed="true">Todas</button>
+                        <button type="button" data-cor-carta="branco" aria-pressed="false">Branco</button>
+                        <button type="button" data-cor-carta="azul" aria-pressed="false">Azul</button>
+                        <button type="button" data-cor-carta="preto" aria-pressed="false">Preto</button>
+                        <button type="button" data-cor-carta="vermelho" aria-pressed="false">Vermelho</button>
+                        <button type="button" data-cor-carta="verde" aria-pressed="false">Verde</button>
+                        <button type="button" data-cor-carta="neutro" aria-pressed="false">Neutro</button>
+                    </div>
+                    <ul id="embreve-cartas" class="embreve-cartas"></ul>
+                    <button type="button" id="embreve-mais" class="botao botao-contorno">Mostrar mais cartas</button>
+                </div>
+            </div>
+            <dialog id="carta-grande" class="carta-grande" aria-label="Carta ampliada"><img width="360" height="504" alt=""><form method="dialog"><button class="botao botao-pequeno">Fechar</button></form></dialog>
         </section>
 
         <section id="jogo" class="secao">
@@ -133,7 +163,8 @@
     </main>
 
     <footer class="rodape"><div class="largura"><span>&copy; 2026 Syntax Code. Arcana Brasilis é um jogo original em desenvolvimento.</span><a href="index.html">syntaxcode.com.br</a></div></footer>
-    <script src="arcana/arcana.js?v=20261228"></script>
+    <script src="arcana/arcana.js?v=20261229"></script>
+    <script src="arcana/vitrine.js?v=20261229" defer></script>
 </body>
 
 </html>
