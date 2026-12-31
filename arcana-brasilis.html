@@ -12,16 +12,16 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:url" content="https://syntaxcode.com.br/arcana-brasilis.html">
-    <meta property="og:image" content="https://syntaxcode.com.br/arcana/img/compartilhar.jpg">
+    <meta property="og:image" content="https://syntaxcode.com.br/arcana/img/compartilhar.jpg?v=2">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#0c1410">
+    <meta name="theme-color" content="#08070a">
     <link rel="icon" href="arcana/img/brasao.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700;800&family=Inter:wght@400;500;600&family=Sancreek&display=swap">
-    <link rel="stylesheet" href="arcana/arcana.css?v=20261229">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@900&family=Grenze:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="arcana/arcana.css?v=20261231">
 </head>
 
 <body>
@@ -39,6 +39,7 @@
             <nav id="menu-principal" class="menu" aria-label="Seções da página">
                 <a href="#cores">As cinco cores</a>
                 <a href="#embreve">Próximas cartas</a>
+                <a href="#carnaval" data-carnaval>Carnaval</a>
                 <a href="#jogo">O jogo</a>
                 <a href="#colecoes">Coleções</a>
                 <a href="#perguntas">Dúvidas</a>
@@ -51,7 +52,7 @@
         <section class="hero">
             <img class="hero-arte" src="arcana/img/boitata.webp" alt="Boitatá, a serpente de fogo, atravessando a mata à noite" fetchpriority="high">
             <div class="largura hero-texto">
-                <h1><span class="logo"><span>Arcana</span><span>Brasilis</span></span><small>Duelos da Terra Encantada</small></h1>
+                <h1><span class="nome-do-jogo"><img src="arcana/img/brasao.svg" alt="" width="148" height="148"><span class="logo"><span>Arcana</span><span>Brasilis</span></span></span><small>Duelos da Terra Encantada</small></h1>
                 <p>Um jogo de cartas com a cara do Brasil. Monte seu deck com lendas, bichos, festas e lugares daqui e chame os encantados para o duelo.</p>
                 <div class="acoes">
                     <a class="botao" href="https://www.youtube.com/@DuranGames" target="_blank" rel="noopener">Ver o jogo no YouTube</a>
@@ -59,6 +60,7 @@
                 </div>
                 <p class="hero-nota">Em desenvolvimento. Ainda não está disponível para baixar.</p>
             </div>
+            <div class="leque" aria-hidden="true"><img src="arcana/img/carta-pastor.webp" alt=""><img src="arcana/img/carta-iara.webp" alt=""><img src="arcana/img/carta-saci.webp" alt=""><img src="arcana/img/carta-matinta.webp" alt=""><img src="arcana/img/carta-curupira.webp" alt=""></div>
         </section>
 
         <section id="cores" class="secao cores" data-cor="vermelho">
@@ -87,6 +89,7 @@
             <div class="largura">
                 <div class="embreve-topo">
                     <a id="destaque" class="embreve-destaque" hidden><img width="360" height="504" alt=""></a>
+                    <div id="embreve-versos" class="embreve-versos" aria-hidden="true"><img src="arcana/img/verso.webp" alt=""><img src="arcana/img/verso.webp" alt=""><img src="arcana/img/verso.webp" alt=""><span>Arcana Brasilis</span></div>
                     <div>
                         <h2 id="embreve-titulo">Despertar dos Gigantes</h2>
                         <p id="embreve-texto" class="abertura">201 cartas novas, reveladas um pouco por dia a partir de 2 de janeiro de 2027. A coleção estreia em 15 de janeiro.</p>
@@ -112,17 +115,39 @@
             <dialog id="carta-grande" class="carta-grande" aria-label="Carta ampliada"><img width="360" height="504" alt=""><form method="dialog"><button class="botao botao-pequeno">Fechar</button></form></dialog>
         </section>
 
+        <section id="carnaval" class="secao carnaval" data-carnaval>
+            <div class="largura">
+                <div class="carnaval-topo">
+                    <img class="carnaval-carta" src="arcana/img/carnaval-mascarados.webp" width="540" height="756" loading="lazy" alt="Mascarados do Carnaval. Criatura Humano Festeiro, força 2, vida 2. Quando entra, chama do grimório as outras cartas com o mesmo nome.">
+                    <div>
+                        <p class="selo-data">De 4 a 14 de fevereiro de 2027</p>
+                        <h2>Os Mascarados</h2>
+                        <p class="abertura">No Carnaval, o bloco desce para a mesa. São quatro etapas, a última contra um chefe, e cada uma dá uma cópia da carta Mascarados do Carnaval, que só sai no evento.</p>
+                        <p class="carnaval-regra">Quando um Mascarado entra, chama todos os outros do grimório. Dá para jogar com um deck emprestado, e perder não custa nada.</p>
+                        <div class="carnaval-mascote"><img src="arcana/img/mascote-arara.webp" loading="lazy" alt="Arara azul e amarela com sombrinha de frevo" width="150"><p>Quem vence partidas no Carnaval também ganha itens para a mesa, como a Arara Foliã.</p></div>
+                    </div>
+                </div>
+                <h3 class="carnaval-titulo">Cartas do jogo fantasiadas para a festa</h3>
+                <ul class="carnaval-cartas">
+                    <li><img src="arcana/img/carnaval-dragao.webp" width="540" height="756" loading="lazy" alt="Dragão da Avenida com a arte Dragão Campeão"></li>
+                    <li><img src="arcana/img/carnaval-rainha.webp" width="540" height="756" loading="lazy" alt="Rainha de Bateria com a arte Rainha da Avenida"></li>
+                    <li><img src="arcana/img/carnaval-boneco.webp" width="540" height="756" loading="lazy" alt="Boneco Gigante com a arte Boneco de Olinda"></li>
+                    <li><img src="arcana/img/carnaval-saci.webp" width="540" height="756" loading="lazy" alt="Saci, Dono do Redemoinho com a arte Saci Folião"></li>
+                </ul>
+            </div>
+        </section>
+
         <section id="jogo" class="secao">
             <div class="largura">
                 <figure class="tela tela-grande">
-                    <img src="arcana/img/tela-duelo.webp" width="1280" height="720" loading="lazy" alt="Duelo em andamento: Saci Menino e dois Cabras do Cangaço atacam a Avó da Estância e as Tocadoras de Gaita">
-                    <figcaption><h2>O duelo</h2><p>Baixe terrenos, chame criaturas e escolha a hora certa de cada mágica. Dá para enfrentar o computador ou outra pessoa pela internet.</p></figcaption>
+                    <img src="arcana/img/tela-duelo.webp?v=2" width="1600" height="900" loading="lazy" alt="Duelo em andamento: um raio atinge o Jacaré-Açu do adversário, diante de Boitatá, Saci e Mula sem Cabeça">
+                    <figcaption><h2>O duelo</h2><p>Baixe terrenos, chame criaturas e escolha a hora certa de cada mágica. Raio, fogo, água e outros elementos aparecem em cima de quem é atingido. Dá para enfrentar o computador ou outra pessoa pela internet.</p></figcaption>
                 </figure>
                 <div class="telas">
-                    <figure class="tela"><img src="arcana/img/tela-desafios.webp" width="1280" height="720" loading="lazy" alt="Tela dos Desafios das Cores, no Caminho das Matas"><figcaption><h3>Campanha e desafios</h3><p>São 15 missões de campanha e 25 desafios, com um guardião no fim de cada caminho.</p></figcaption></figure>
-                    <figure class="tela"><img src="arcana/img/tela-album.webp" width="1280" height="720" loading="lazy" alt="Álbum com as cartas da coleção"><figcaption><h3>Álbum e decks</h3><p>Complete as coleções e monte seus decks do seu jeito, com uma cor ou com várias.</p></figcaption></figure>
-                    <figure class="tela"><img src="arcana/img/tela-feira.webp" width="1280" height="720" loading="lazy" alt="Feira com os boosters das coleções"><figcaption><h3>Feira</h3><p>Abra boosters com as moedas que você ganha jogando. Nada é vendido por dinheiro de verdade.</p></figcaption></figure>
-                    <figure class="tela"><img src="arcana/img/tela-atelie.webp" width="1280" height="720" loading="lazy" alt="Ateliê com os mascotes caramelo, capivara, mico-leão e tatu-bola"><figcaption><h3>Ateliê</h3><p>Leve um mascote para a mesa: tem caramelo, capivara, mico-leão e tatu-bola.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-desafios.webp?v=2" width="1280" height="720" loading="lazy" alt="Tela dos Desafios das Cores, no Caminho das Velas"><figcaption><h3>Campanha e desafios</h3><p>São 15 missões de campanha e 25 desafios, com um guardião no fim de cada caminho.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-album.webp?v=2" width="1280" height="720" loading="lazy" alt="Álbum com as cartas da coleção"><figcaption><h3>Álbum e decks</h3><p>Complete as coleções e monte seus decks do seu jeito, com uma cor ou com várias.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-feira.webp?v=2" width="1280" height="720" loading="lazy" alt="Feira com os boosters das coleções"><figcaption><h3>Feira</h3><p>Abra boosters com as moedas que você ganha jogando. Nada é vendido por dinheiro de verdade.</p></figcaption></figure>
+                    <figure class="tela"><img src="arcana/img/tela-atelie.webp?v=2" width="1280" height="720" loading="lazy" alt="Ateliê com os mascotes caramelo, capivara, mico-leão e tatu-bola"><figcaption><h3>Ateliê</h3><p>Leve um mascote para a mesa: tem caramelo, capivara, mico-leão e tatu-bola.</p></figcaption></figure>
                 </div>
             </div>
         </section>
@@ -163,8 +188,8 @@
     </main>
 
     <footer class="rodape"><div class="largura"><span>&copy; 2026 Syntax Code. Arcana Brasilis é um jogo original em desenvolvimento.</span><a href="index.html">syntaxcode.com.br</a></div></footer>
-    <script src="arcana/arcana.js?v=20261229"></script>
-    <script src="arcana/vitrine.js?v=20261229" defer></script>
+    <script src="arcana/arcana.js?v=20261231"></script>
+    <script src="arcana/vitrine.js?v=20261231" defer></script>
 </body>
 
 </html>

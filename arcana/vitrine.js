@@ -9,6 +9,8 @@
     if (location.hostname === 'localhost') hoje = new URLSearchParams(location.search).get('dia') || hoje;
     const curta = iso => iso.split('-').reverse().slice(0, 2).join('/');
     const pegar = id => document.getElementById(id);
+    // o Carnaval sai da página sozinho quando o evento acaba
+    if (hoje > '2027-02-14') document.querySelectorAll('[data-carnaval]').forEach(item => item.remove());
     let lista;
     try { lista = await (await fetch(`${PASTA}cartas.json?v=20261229`)).json(); } catch { return; } // sem a lista, fica o texto da página
 
@@ -17,7 +19,13 @@
     const reveladas = [...passados].reverse().flatMap(dia => dia.cartas.map(carta => ({ ...carta, dia: dia.dia })));
     const deHoje = lista.dias.find(dia => dia.dia === hoje);
     const estreou = hoje >= lista.estreia;
-    if (!reveladas.length) return;
+    if (!reveladas.length) {
+        // ainda não começou: conta os dias em vez de deixar a seção vazia
+        const faltam = Math.round((Date.parse(lista.dias[0].dia) - Date.parse(hoje)) / 864e5);
+        pegar('embreve-conta').textContent = faltam === 1 ? 'As primeiras cartas chegam amanhã' : `Faltam ${faltam} dias para as primeiras cartas`;
+        return;
+    }
+    pegar('embreve-versos').remove();
 
     const imagem = carta => `${PASTA}${String(carta.n).padStart(3, '0')}.webp`;
     const descricao = carta => `${carta.nome}. ${carta.tipo}. ${carta.texto.replace(/\n/g, ' ')}${carta.forca === undefined ? '' : ` Força ${carta.forca}, vida ${carta.vida}.`}`;
