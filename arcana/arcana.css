@@ -1,5 +1,5 @@
 /* Arcana Brasilis — página de apresentação. Cores, letras e artes são as do próprio jogo. */
-:root {
+:root { color-scheme: dark;
     --noite: #08070a; --mata: #10261c; --mata-2: #0b4a33; --ouro: #f3b548; --ouro-claro: #ffe09a; --papel: #f3e6c6; --suave: #c9bea6; --linha: rgba(226, 180, 90, .32);
     --titulo: 'Grenze', Georgia, serif; --logo: 'Cinzel Decorative', Georgia, serif; --corpo: 'Inter', 'Segoe UI', system-ui, sans-serif;
 }
@@ -33,14 +33,13 @@ a { color: var(--ouro-claro); }
 .menu-botao { display: none; min-height: 44px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 10px; background: none; color: var(--papel); font: 600 16px var(--corpo); }
 
 .hero { position: relative; display: grid; align-items: center; min-height: min(780px, calc(100svh - 104px)); overflow: hidden; }
-.hero-arte { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 28%; }
+.hero-arte { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(5, 5, 8, .93) 0%, rgba(5, 5, 8, .74) 36%, rgba(5, 5, 8, .08) 68%), linear-gradient(0deg, var(--noite), transparent 24%); }
 .hero-texto { position: relative; z-index: 1; padding-top: 48px; padding-bottom: 56px; }
 .nome-do-jogo { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 22px); }
 .nome-do-jogo img { flex: none; width: clamp(76px, 11vw, 158px); height: auto; filter: drop-shadow(0 0 26px rgba(255, 150, 50, .45)) drop-shadow(0 6px 10px rgba(0, 0, 0, .7)); }
-.logo { display: block; font: 900 clamp(2.35rem, 6vw, 5.3rem)/1.06 var(--logo); filter: drop-shadow(0 2px 0 #4a1f05) drop-shadow(0 6px 14px #000); }
-.logo span { display: block; padding: .04em 0 .08em; background: linear-gradient(180deg, #fffdf2 12%, #ffe7a6 46%, #e6a13a 62%, #9c5313 94%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.logo span + span { margin-top: -.1em; }
+/* O nome é imagem de propósito: navegador com modo escuro forçado inverte degradê em letra */
+.nome-do-jogo .logo { display: block; width: clamp(215px, 33vw, 490px); height: auto; flex: none; }
 .hero h1 small { display: inline-block; margin-top: 18px; padding: 8px 36px 9px 20px; background: linear-gradient(90deg, #0f6a45, #0b4a33); clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 50%, 100% 100%, 0 100%); color: #fff3cf; font: 700 1.25rem/1.2 var(--titulo); }
 .hero p { max-width: 47ch; margin-top: 22px; font-size: 1.16rem; }
 .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
@@ -118,6 +117,7 @@ details p { padding-bottom: 20px; color: var(--suave); max-width: 62ch; }
 
 @media (max-width: 1140px) { .leque { display: none; } }
 @media (max-width: 960px) {
+    .hero p { max-width: 38ch; }
     .carnaval-cartas { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 620px; }
     .colecoes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .colecoes li { min-height: 360px; }
@@ -128,9 +128,9 @@ details p { padding-bottom: 20px; color: var(--suave); max-width: 62ch; }
 }
 @media (max-width: 720px) {
     .hero { align-items: end; min-height: 0; }
-    .hero-arte { position: relative; height: 300px; object-position: 80% 20%; }
-    .hero::after { background: linear-gradient(0deg, var(--noite) 0, var(--noite) calc(100% - 300px), transparent calc(100% - 170px)); }
-    .hero-texto { margin-top: -90px; padding-top: 0; z-index: 2; }
+    .hero-arte { position: relative; height: 380px; object-position: 62% 0; }
+    .hero::after { background: linear-gradient(0deg, var(--noite) 0, var(--noite) calc(100% - 374px), transparent calc(100% - 270px)); }
+    .hero-texto { margin-top: -76px; padding-top: 0; z-index: 2; }
     .cores-grade, .perguntas, .telas, .tela-grande figcaption { grid-template-columns: minmax(0, 1fr); }
     .tela-grande figcaption { gap: 8px; }
     .cores-carta { order: 2; } .cores-carta img { width: 290px; }
