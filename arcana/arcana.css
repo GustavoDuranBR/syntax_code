@@ -33,7 +33,10 @@ a { color: var(--ouro-claro); }
 .menu-botao { display: none; min-height: 44px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 10px; background: none; color: var(--papel); font: 600 16px var(--corpo); }
 
 .hero { position: relative; display: grid; align-items: center; min-height: min(780px, calc(100svh - 104px)); overflow: hidden; }
-.hero-arte { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+/* a arte começa depois do texto e surge aos poucos, para a lenda não ficar atrás do nome */
+.hero-fotos { position: absolute; inset: 0 0 0 19%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%); mask-image: linear-gradient(90deg, transparent, #000 34%); }
+.hero-arte { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--x, 50%) 12%; opacity: 0; transition: opacity 1.4s ease; }
+.hero-arte.na-vez { opacity: 1; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(5, 5, 8, .93) 0%, rgba(5, 5, 8, .74) 36%, rgba(5, 5, 8, .08) 68%), linear-gradient(0deg, var(--noite), transparent 24%); }
 .hero-texto { position: relative; z-index: 1; padding-top: 48px; padding-bottom: 56px; }
 .nome-do-jogo { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 22px); }
@@ -47,6 +50,13 @@ a { color: var(--ouro-claro); }
 .leque img { position: absolute; bottom: 0; left: calc(var(--i) * 92px); width: 196px; border-radius: 10px; transform-origin: 50% 120%; transform: translateY(var(--y)) rotate(var(--g)); filter: drop-shadow(0 12px 20px rgba(0, 0, 0, .7)); }
 .leque img:nth-child(1) { --i: 0; --y: 34px; --g: -14deg; } .leque img:nth-child(2) { --i: 1; --y: 8px; --g: -7deg; } .leque img:nth-child(3) { --i: 2; --y: 0px; --g: 0deg; } .leque img:nth-child(4) { --i: 3; --y: 8px; --g: 7deg; } .leque img:nth-child(5) { --i: 4; --y: 34px; --g: 14deg; }
 .hero .hero-nota { margin-top: 18px; font-size: 1rem; color: var(--suave); }
+.hero-passos { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 22px; } .hero-passos[hidden] { display: none; }
+.hero-pontos { display: flex; margin-left: -8px; }
+.hero-ponto { width: 28px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.hero-ponto::before { content: ""; width: 9px; height: 9px; border-radius: 2px; transform: rotate(45deg); background: rgba(243, 230, 198, .38); transition: background .3s, box-shadow .3s; }
+.hero-ponto:hover::before { background: var(--ouro-claro); } .hero-ponto[aria-pressed="true"]::before { background: var(--ouro); box-shadow: 0 0 10px var(--ouro); }
+.hero-quem { font: 700 1.05rem/1 var(--titulo); color: var(--ouro-claro); }
+.hero-pausa { min-height: 32px; padding: 0 12px; border: 1px solid var(--linha); border-radius: 6px; background: rgba(8, 7, 10, .5); color: var(--suave); font: 500 .85rem var(--corpo); cursor: pointer; } .hero-pausa:hover { color: var(--ouro-claro); }
 
 .cores { --cor: #b8402a; background: radial-gradient(760px 620px at 24% 50%, color-mix(in srgb, var(--cor) 62%, transparent), transparent 72%), var(--noite); }
 .cores[data-cor="branco"] { --cor: #a78b45; } .cores[data-cor="azul"] { --cor: #1f64a8; } .cores[data-cor="preto"] { --cor: #5a3a86; } .cores[data-cor="verde"] { --cor: #1f7a45; }
@@ -128,7 +138,7 @@ details p { padding-bottom: 20px; color: var(--suave); max-width: 62ch; }
 }
 @media (max-width: 720px) {
     .hero { align-items: end; min-height: 0; }
-    .hero-arte { position: relative; height: 380px; object-position: 62% 0; }
+    .hero-fotos { position: relative; inset: auto; height: 380px; -webkit-mask-image: none; mask-image: none; } .hero-arte { object-position: var(--x, 50%) 0; }
     .hero::after { background: linear-gradient(0deg, var(--noite) 0, var(--noite) calc(100% - 374px), transparent calc(100% - 270px)); }
     .hero-texto { margin-top: -76px; padding-top: 0; z-index: 2; }
     .cores-grade, .perguntas, .telas, .tela-grande figcaption { grid-template-columns: minmax(0, 1fr); }
